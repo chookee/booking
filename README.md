@@ -100,6 +100,10 @@ python backend.py
 ```bash
 python app.py
 ```
+### 6. Запустите приложение терминале
+```bash
+python main.py
+```
 
 ---
 
